@@ -1,16 +1,14 @@
-## Hi there 👋
+# Marwa Aznagui
 
-<!--
-**marou-va/marou-va** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Élève ingénieure en dernière année, cycle ILISI (Ingénierie Logicielle et Intégration des Systèmes Informatiques), FST Mohammedia.
 
-Here are some ideas to get you started:
+**Je recherche un stage PFE de 6 mois en IA et data, à partir de février 2027.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets
+
+| Projet | Description | Technologies |
+|---|---|---|
+| [Morocco Data Intelligence](https://github.com/marou-va/morocco-data-intelligence) | Collecte de données économiques sur le Maroc (en cours) | Python, API Banque mondiale |
+| [Lmaw9af](https://github.com/marou-va/Lmaw9af) | Mise en relation de clients et d'artisans à Casablanca (projet d'équipe) | Flutter, Next.js, TypeScript, PostGIS, Kafka |
+| [Traffic Map](https://github.com/marou-va/traffic-map) | Carte interactive de 228 stations de mesure du trafic | Node.js, MongoDB, Leaflet, Docker |
+| [Fil-Rouge](https://github.com/marou-va/Fil-Rouge) | Site e-commerce avec espace d'administration (projet d'équipe) | Java 17, Jakarta EE, Hibernate, MySQL |
